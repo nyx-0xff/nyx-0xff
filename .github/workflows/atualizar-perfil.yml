@@ -1,0 +1,41 @@
+name: Atualizar Perfil Automaticamente
+
+on:
+  push:
+    paths:
+      - "scripts/atualizar_perfil.py"
+      - ".github/workflows/atualizar-perfil.yml"
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar SVGs e atualizar listas do README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: nyx-0xff
+        run: python scripts/atualizar_perfil.py
+
+      - name: Salvar alterações no repositório
+        run: |
+          git config user.name "nyx-0xff"
+          git config user.email "366699215+nyx-0xff@users.noreply.github.com"
+          git add README.md assets/
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore: atualiza perfil e estatisticas [skip ci]"
+            git push
+          fi
