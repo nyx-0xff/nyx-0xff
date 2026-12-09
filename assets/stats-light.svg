@@ -5,7 +5,7 @@
   <line x1="20" y1="47" x2="360" y2="47" stroke="#EAEEF2" stroke-width="1"/>
 
   <text x="20" y="77" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Repositórios públicos</text>
-  <text x="360" y="77" text-anchor="end" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">1</text>
+  <text x="360" y="77" text-anchor="end" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">2</text>
 
   <text x="20" y="105" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Estrelas recebidas</text>
   <text x="360" y="105" text-anchor="end" fill="#FF003C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">0</text>
