@@ -1,0 +1,20 @@
+<svg width="380" height="198" viewBox="0 0 380 198" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="379" height="197" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <rect x="0" y="0" width="380" height="4" rx="2" fill="#FF003C"/>
+  <text x="20" y="34" fill="#FF003C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">// ESTATÍSTICAS · nyx-0xff</text>
+  <line x1="20" y1="47" x2="360" y2="47" stroke="#21262D" stroke-width="1"/>
+
+  <text x="20" y="77" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Repositórios públicos</text>
+  <text x="360" y="77" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">1</text>
+
+  <text x="20" y="105" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Estrelas recebidas</text>
+  <text x="360" y="105" text-anchor="end" fill="#FF003C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">0</text>
+
+  <text x="20" y="133" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Forks nos projetos</text>
+  <text x="360" y="133" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">0</text>
+
+  <text x="20" y="161" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Seguidores</text>
+  <text x="360" y="161" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">0</text>
+
+  <text x="20" y="185" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Atualizado em 08/12/2026 · sync automático</text>
+</svg>

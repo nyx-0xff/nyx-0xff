@@ -80,7 +80,7 @@ estilo:   Código limpo e privacidade real
 ## `// 03 · projetos (atualização automática)`
 
 <!-- REPOS:START -->
-> _Aguardando a primeira sincronização automática pelo GitHub Actions..._
+> _Nenhum projeto publicado ainda. Assim que você criar qualquer repositório público novo, ele aparece aqui sozinho._
 <!-- REPOS:END -->
 
 ---
@@ -88,7 +88,7 @@ estilo:   Código limpo e privacidade real
 ## `// 04 · atividade recente`
 
 <!-- ATIVIDADE:START -->
-> _Aguardando a primeira sincronização de atividades..._
+> _Sem atividades públicas recentes registradas ainda._
 <!-- ATIVIDADE:END -->
 
 ---

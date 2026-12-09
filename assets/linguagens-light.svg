@@ -1,0 +1,10 @@
+<svg width="380" height="198" viewBox="0 0 380 198" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="379" height="197" rx="10" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <rect x="0" y="0" width="380" height="4" rx="2" fill="#FF003C"/>
+  <text x="20" y="34" fill="#FF003C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">// LINGUAGENS MAIS USADAS</text>
+  <line x1="20" y1="47" x2="360" y2="47" stroke="#EAEEF2" stroke-width="1"/>
+  <text x="20" y="74" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Python</text>
+  <text x="360" y="74" text-anchor="end" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">100.0%</text>
+  <rect x="20" y="80" width="340" height="7" rx="3.5" fill="#EAEEF2"/>
+  <rect x="20" y="80" width="340" height="7" rx="3.5" fill="#FF003C"/>
+</svg>
