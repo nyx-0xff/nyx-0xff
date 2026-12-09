@@ -1,9 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b0014,100:ff003c&height=210&section=header&text=nyx-0xff&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=python%20%C2%B7%20automa%C3%A7%C3%A3o%20%C2%B7%20linux%20%C2%B7%20ia&descAlignY=63&descSize=16&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,50:6b001e,100:ff003c&height=210&section=header&text=nyx-0xff&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=python%20%C2%B7%20automa%C3%A7%C3%A3o%20%C2%B7%20linux%20%C2%B7%20ia&descAlignY=63&descSize=16&animation=fadeIn" />
-    <img width="100%" alt="Banner nyx-0xff" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b0014,100:ff003c&height=210&section=header&text=nyx-0xff&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=python%20%C2%B7%20automa%C3%A7%C3%A3o%20%C2%B7%20linux%20%C2%B7%20ia&descAlignY=63&descSize=16&animation=fadeIn" />
-  </picture>
+  <img width="100%" alt="Banner nyx-0xff" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b0014,100:ff003c&height=210&section=header&text=nyx-0xff&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=python%20%C2%B7%20automa%C3%A7%C3%A3o%20%C2%B7%20linux%20%C2%B7%20ia&descAlignY=63&descSize=16&animation=fadeIn" />
 </div>
 
 <p align="center">
