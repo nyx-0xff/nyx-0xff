@@ -79,7 +79,7 @@ estilo:   Código limpo e privacidade real
 - [**ghost-guard**](https://github.com/nyx-0xff/ghost-guard) · `Python` · ⭐ 0 · 🍴 0 · _atualizado em 09/12/2026_
   CLI pre-commit em Python com entropia de Shannon e IA para bloquear vazamento de segredos no Git
 
-<sub>Sincronizado automaticamente em 10/12/2026 às 04:39 (horário de Brasília).</sub>
+<sub>Sincronizado automaticamente em 10/12/2026 às 10:30 (horário de Brasília).</sub>
 <!-- REPOS:END -->
 
 ---
@@ -87,10 +87,11 @@ estilo:   Código limpo e privacidade real
 ## `// 04 · atividade recente`
 
 <!-- ATIVIDADE:START -->
+- `08/12/2026` · Enviou **atualização de código** em [**nyx-0xff/nyx-0xff**](https://github.com/nyx-0xff/nyx-0xff)
+- `08/12/2026` · Enviou **atualização de código** em [**nyx-0xff/nyx-0xff**](https://github.com/nyx-0xff/nyx-0xff)
 - `09/12/2026` · Enviou **atualização de código** em [**nyx-0xff/ghost-guard**](https://github.com/nyx-0xff/ghost-guard)
 - `09/12/2026` · Enviou **atualização de código** em [**nyx-0xff/ghost-guard**](https://github.com/nyx-0xff/ghost-guard)
 - `08/12/2026` · Criou nova branch/tag em [**nyx-0xff/ghost-guard**](https://github.com/nyx-0xff/ghost-guard)
-- `08/12/2026` · Enviou **atualização de código** em [**nyx-0xff/nyx-0xff**](https://github.com/nyx-0xff/nyx-0xff)
 <!-- ATIVIDADE:END -->
 
 ---
