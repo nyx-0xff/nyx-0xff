@@ -4,7 +4,19 @@
   <text x="20" y="34" fill="#FF003C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">// LINGUAGENS MAIS USADAS</text>
   <line x1="20" y1="47" x2="360" y2="47" stroke="#21262D" stroke-width="1"/>
   <text x="20" y="74" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Python</text>
-  <text x="360" y="74" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">100.0%</text>
+  <text x="360" y="74" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">84.2%</text>
   <rect x="20" y="80" width="340" height="7" rx="3.5" fill="#21262D"/>
-  <rect x="20" y="80" width="340" height="7" rx="3.5" fill="#FF003C"/>
+  <rect x="20" y="80" width="286" height="7" rx="3.5" fill="#FF003C"/>
+  <text x="20" y="104" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">HTML</text>
+  <text x="360" y="104" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">5.6%</text>
+  <rect x="20" y="110" width="340" height="7" rx="3.5" fill="#21262D"/>
+  <rect x="20" y="110" width="19" height="7" rx="3.5" fill="#FF4D79"/>
+  <text x="20" y="134" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">TypeScript</text>
+  <text x="360" y="134" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">5.1%</text>
+  <rect x="20" y="140" width="340" height="7" rx="3.5" fill="#21262D"/>
+  <rect x="20" y="140" width="17" height="7" rx="3.5" fill="#A855F7"/>
+  <text x="20" y="164" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">CSS</text>
+  <text x="360" y="164" text-anchor="end" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">2.8%</text>
+  <rect x="20" y="170" width="340" height="7" rx="3.5" fill="#21262D"/>
+  <rect x="20" y="170" width="9" height="7" rx="3.5" fill="#0EA5E9"/>
 </svg>
